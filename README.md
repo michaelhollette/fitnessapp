@@ -1,4 +1,4 @@
-# Fitness AI
+# Fitness First
 
 An AI-powered fitness tracking application that gives you a personal coach with access to all your data — nutrition, workouts, sleep, and daily metrics.
 
